@@ -18,8 +18,10 @@ p_load(
   dplyr,          # Manipulación de datos
   readr,          # Lectura de archivos
   knitr,          # Generación de reportes
-  kableExtra,      # Tablas mejoradas
-  here
+  kableExtra,     # Tablas mejoradas
+  here,           # Manejo de rutas
+  fixest,         # Modelos de efectos fijos
+  modelsummary    # Tablas de modelos (mejor integración con fixest)
 )
 # Definir rutas 
 # Identificamos la ruta del script actual
