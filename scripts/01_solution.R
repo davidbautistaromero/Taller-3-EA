@@ -481,4 +481,4 @@ if(file.exists(output_file)) {
 # Escribir nueva tabla
 writeLines(latex_table, output_file)
 
-## Se usó IA para comentar el código y para calcular el miu
+## Se usó IA para comentar el código y para calcular el miu y para la construcción de tablas de salida en LaTex
