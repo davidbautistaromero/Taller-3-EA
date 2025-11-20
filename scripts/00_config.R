@@ -21,7 +21,10 @@ p_load(
   kableExtra,     # Tablas mejoradas
   here,           # Manejo de rutas
   fixest,         # Modelos de efectos fijos
-  modelsummary    # Tablas de modelos (mejor integración con fixest)
+  modelsummary,   # Tablas de modelos (mejor integración con fixest)
+  bacondecomp,
+  broom,
+  did
 )
 # Definir rutas 
 # Identificamos la ruta del script actual
