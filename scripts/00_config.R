@@ -24,7 +24,10 @@ p_load(
   modelsummary,   # Tablas de modelos (mejor integración con fixest)
   bacondecomp,
   broom,
-  did
+  did,
+  Synth,
+  lubridate,
+  gridExtra
 )
 # Definir rutas 
 # Identificamos la ruta del script actual

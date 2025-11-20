@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Comparación de RMSPE Pre-Tratamiento: Control Sintético vs. Regresión}
+\label{tab:rmspe_comparacion}
+\begin{tabular}{lc}
+\hline\hline
+Método & RMSPE Pre-Tratamiento \\
+\hline
+Control Sintético (Abadie) & 0.010831 \\
+Pesos de Regresión (MCO) & 0.007448 \\
+\hline\hline
+\end{tabular}
+\vspace{0.2cm}
+
+\begin{minipage}{0.9\textwidth}
+\small
+\textit{Notas:} RMSPE = Root Mean Squared Prediction Error. Mide el ajuste promedio del modelo sintético a la unidad tratada en el periodo pre-tratamiento. Un valor menor indica mejor ajuste. El Control Sintético (Abadie) minimiza el RMSPE sujeto a restricciones de no negatividad y suma igual a 1. El método de regresión (MCO) estima pesos sin estas restricciones.
+\end{minipage}
+\end{table}
+
